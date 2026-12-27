@@ -1,0 +1,2 @@
+Reduce random noise is based on TemporalFix by pifroggi, https://github.com/pifroggi/vs_temporalfix, Apache License 2.0.
+Changes by Xyether: a smaller layout, weights retrained to copy the original at strength 2, and new CUDA kernels for the Tesla T4.

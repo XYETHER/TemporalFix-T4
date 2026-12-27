@@ -1,0 +1,11 @@
+# Large .xyether packages are published as GitHub Release assets (v0.1.0),
+# not committed as repository blobs.
+*.xyether
+
+# Local caches and private bridge material must never be committed.
+__pycache__/
+*.pyc
+.bridge
+.bridge.*
+*.part
+*.tmp
